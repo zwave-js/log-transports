@@ -1742,13 +1742,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/node12@npm:^1.0.11":
-  version: 1.0.11
-  resolution: "@tsconfig/node12@npm:1.0.11"
-  checksum: 10/5ce29a41b13e7897a58b8e2df11269c5395999e588b9a467386f99d1d26f6c77d1af2719e407621412520ea30517d718d5192a32403b8dfcc163bf33e40a338a
-  languageName: node
-  linkType: hard
-
 "@tsconfig/node12@npm:^1.0.7":
   version: 1.0.9
   resolution: "@tsconfig/node12@npm:1.0.9"
@@ -1760,6 +1753,13 @@ __metadata:
   version: 1.0.1
   resolution: "@tsconfig/node14@npm:1.0.1"
   checksum: 10/976345e896c0f059867f94f8d0f6ddb8b1844fb62bf36b727de8a9a68f024857e5db97ed51d3325e23e0616a5e48c034ff51a8d595b3fe7e955f3587540489be
+  languageName: node
+  linkType: hard
+
+"@tsconfig/node14@npm:^14.1.0":
+  version: 14.1.10
+  resolution: "@tsconfig/node14@npm:14.1.10"
+  checksum: 10/f02992da3f3738d9e626d9237805dffce5ee0d00b486ffecd4217da82a9ec123ee74a08cd80b378be11142f3a14f6b9e9c964bb456f1c6dc18dd3ebc1912c4e5
   languageName: node
   linkType: hard
 
@@ -2133,7 +2133,7 @@ __metadata:
   dependencies:
     "@alcalzone/release-script": "npm:3.8.0"
     "@alcalzone/release-script-plugin-license": "npm:3.5.9"
-    "@tsconfig/node12": "npm:^1.0.11"
+    "@tsconfig/node14": "npm:^14.1.0"
     "@types/jest": "npm:^29.2.5"
     "@types/logfmt": "npm:^1.2.3"
     "@types/node": "npm:^18.15.11"
