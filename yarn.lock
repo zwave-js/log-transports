@@ -47,15 +47,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alcalzone/release-script-core@npm:3.5.9":
-  version: 3.5.9
-  resolution: "@alcalzone/release-script-core@npm:3.5.9"
-  dependencies:
-    execa: "npm:^5.1.1"
-  checksum: 10/3ed80f010c9976ea01c245a58844a8664862fb128557963895040ac12c12014bc5af16fb915e7deab52ba84af6d47a06fd0cef63b10f0e1b51796f24416ea159
-  languageName: node
-  linkType: hard
-
 "@alcalzone/release-script-core@npm:3.7.0":
   version: 3.7.0
   resolution: "@alcalzone/release-script-core@npm:3.7.0"
@@ -96,14 +87,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@alcalzone/release-script-plugin-license@npm:3.5.9":
-  version: 3.5.9
-  resolution: "@alcalzone/release-script-plugin-license@npm:3.5.9"
+"@alcalzone/release-script-plugin-license@npm:3.7.0":
+  version: 3.7.0
+  resolution: "@alcalzone/release-script-plugin-license@npm:3.7.0"
   dependencies:
-    "@alcalzone/release-script-core": "npm:3.5.9"
+    "@alcalzone/release-script-core": "npm:3.7.0"
     fs-extra: "npm:^10.1.0"
     tiny-glob: "npm:^0.2.9"
-  checksum: 10/ac51969f67917568a4cf2e3f5a836412935a2b06638288bb45ce8d20f13e0d9ccafe329c4f9451d915461f477dc8e900d29c4ca8eea4692b01442e4b0954273c
+  checksum: 10/990279c7f12efd3111b1848efa60340e6c5ce9329bb57a553ad063ad3bdbb53f195c72ebff36777c5bfcabec1328b75cc526b8d55fb568cbb6dc303a37f8cac5
   languageName: node
   linkType: hard
 
@@ -2132,7 +2123,7 @@ __metadata:
   resolution: "@zwave-js/log-transports@workspace:."
   dependencies:
     "@alcalzone/release-script": "npm:3.8.0"
-    "@alcalzone/release-script-plugin-license": "npm:3.5.9"
+    "@alcalzone/release-script-plugin-license": "npm:3.7.0"
     "@tsconfig/node12": "npm:^1.0.11"
     "@types/jest": "npm:^29.2.5"
     "@types/logfmt": "npm:^1.2.3"
