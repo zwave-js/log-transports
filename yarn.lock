@@ -1882,10 +1882,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^18.15.11":
-  version: 18.15.11
-  resolution: "@types/node@npm:18.15.11"
-  checksum: 10/ffadc25bea2c8c79db77ab6ad083938c976e2fc4a5ac52cfbdfe387df4404d02813e0f127a6666f5910f8975ff825f2225a8aba734bab7daa652ad60e6d34f45
+"@types/node@npm:^18.19.130":
+  version: 18.19.130
+  resolution: "@types/node@npm:18.19.130"
+  dependencies:
+    undici-types: "npm:~5.26.4"
+  checksum: 10/ebb85c6edcec78df926de27d828ecbeb1b3d77c165ceef95bfc26e171edbc1924245db4eb2d7d6230206fe6b1a1f7665714fe1c70739e9f5980d8ce31af6ef82
   languageName: node
   linkType: hard
 
@@ -2087,7 +2089,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@zwave-js/log-transport-json@workspace:packages/json"
   dependencies:
-    "@types/node": "npm:^18.15.11"
+    "@types/node": "npm:^18.19.130"
     "@zwave-js/core": "npm:>=10.16.0"
     "@zwave-js/shared": "npm:>=10.22.3"
     typescript: "npm:~4.9.5"
@@ -2127,7 +2129,7 @@ __metadata:
     "@tsconfig/node12": "npm:^1.0.11"
     "@types/jest": "npm:^29.2.5"
     "@types/logfmt": "npm:^1.2.3"
-    "@types/node": "npm:^18.15.11"
+    "@types/node": "npm:^18.19.130"
     "@types/triple-beam": "npm:^1.3.5"
     "@typescript-eslint/eslint-plugin": "npm:^5.59.1"
     "@typescript-eslint/parser": "npm:^5.59.1"
@@ -7244,6 +7246,13 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10/5659316360b5cc2d6f5931b346401fa534107b68b60179cf14970e27978f0936c1d5c46f4b5b8175f8cba0430f522b3ce355b4b724c0ea36ce6c0347fab25afd
+  languageName: node
+  linkType: hard
+
+"undici-types@npm:~5.26.4":
+  version: 5.26.5
+  resolution: "undici-types@npm:5.26.5"
+  checksum: 10/0097779d94bc0fd26f0418b3a05472410408877279141ded2bd449167be1aed7ea5b76f756562cb3586a07f251b90799bab22d9019ceba49c037c76445f7cddd
   languageName: node
   linkType: hard
 
